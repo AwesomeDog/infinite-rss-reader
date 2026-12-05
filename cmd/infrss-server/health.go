@@ -97,6 +97,7 @@ func readFeedHealth(feeds []Feed, logDir string) ([]feedHealth, map[string]int, 
 			return nil, nil, nil, err
 		}
 		scanner := bufio.NewScanner(file)
+		scanner.Buffer(make([]byte, 64*1024), 16<<20)
 		for scanner.Scan() {
 			line := scanner.Text()
 			if len(line) < 26 || !strings.Contains(line, " rss method=GET ") {
