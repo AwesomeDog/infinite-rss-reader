@@ -133,9 +133,8 @@
         <Modal title={<Space>📁 Folder Navigation<Button size="small" onClick={() => setExpandAll(v => !v)}>{expandAll ? "Collapse All" : "Expand All"}</Button></Space>} open={open} onCancel={onClose} footer={null}>
             {treeData.length ? (
                 <DirectoryTree key={String(expandAll)} defaultExpandAll={expandAll} treeData={treeData} style={{overflow: 'auto'}}
-                    onSelect={(_, {node}) => node.fullPath && window.open(`/?unread=true&folder=${encodeURIComponent(node.fullPath)}`, '_blank')}
-                    titleRender={(node) => <span>{node.title}{node.count > 0 &&
-                    <Tag color="blue" style={{marginLeft: 8}}>{node.count}</Tag>}</span>}/>
+                    titleRender={(node) => <a href={`/?unread=true&folder=${encodeURIComponent(node.fullPath)}`} {...NEW_TAB} onClick={e => e.stopPropagation()}>{node.title}{node.count > 0 &&
+                    <Tag color="blue" style={{marginLeft: 8}}>{node.count}</Tag>}</a>}/>
             ) : <Text type="secondary">No folder data available</Text>}
         </Modal>
     );
