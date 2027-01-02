@@ -3,7 +3,7 @@
 [![Latest release](https://img.shields.io/github/v/release/AwesomeDog/infinite-rss-reader?label=download)](https://github.com/AwesomeDog/infinite-rss-reader/releases)
 [![Downloads](https://img.shields.io/github/downloads/AwesomeDog/infinite-rss-reader/total?label=downloads)](https://github.com/AwesomeDog/infinite-rss-reader/releases)
 [![License: MIT](https://img.shields.io/github/license/AwesomeDog/infinite-rss-reader)](LICENSE)
-[![Go 1.26+](https://img.shields.io/badge/Go-1.26%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
+[![Go 1.27+](https://img.shields.io/badge/Go-1.27%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Platforms: Windows | macOS | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](#installation)
 [![Stars](https://img.shields.io/github/stars/AwesomeDog/infinite-rss-reader?style=flat)](https://github.com/AwesomeDog/infinite-rss-reader/stargazers)
 
@@ -278,7 +278,7 @@ graph LR
 
 ## Building from source
 
-Requires **Go 1.26+**.
+Requires **Go 1.27+**.
 
 ```bash
 git clone https://github.com/AwesomeDog/infinite-rss-reader.git
